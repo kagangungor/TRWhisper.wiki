@@ -24,7 +24,7 @@ This wiki page provides detailed technical information regarding TRWhisper's arc
   2. Copies the transcribed text to the clipboard.
   3. Uses the Win32 `SendInput` API to simulate `Ctrl + V`, instantly pasting into the active window.
   4. Restores your previous clipboard content (text, images, etc.) after 150 ms.
-- **Privacy-First & Local Engine:** Voice data is never transmitted to any cloud. Transcription is processed entirely locally on CPU/GPU via the `whisper.cpp` engine using the `ggml-small.bin` model.
+- **Privacy-First & Local Engine:** Voice data is never transmitted to any cloud. Transcription is processed entirely locally on CPU/GPU via the `whisper.cpp` engine using the `ggml-large-v3-turbo-q5_0.bin` model.
 - **Optional LLM Cleanup:** When performing push-to-talk with the **Right Ctrl + Right Shift** combination, filler words (`um`, `uh`, `like`, `you know` / `ııı`, `eee`, `şey`) are eliminated and punctuation/spelling is corrected via Gemini or OpenAI API before pasting.
 - **WPF Pill Overlay:** A sleek, animated overlay window positioned at the center of the screen or aligned with the cursor to provide instant real-time status feedback.
 - **Markdown Journaling:** Successful dictations are automatically archived with timestamps into `%USERPROFILE%\Dictation\YYYY-MM.md`.
