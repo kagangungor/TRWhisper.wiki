@@ -24,7 +24,7 @@ Bu wiki sayfasında TRWhisper'ın çalışma mimarisi, kurulum gereksinimleri, y
   2. Transkript metnini panoya kopyalar.
   3. Win32 `SendInput` ile `Ctrl + V` tuşlayarak aktif pencereye anında yapıştırır.
   4. 150 ms sonra panodaki eski içeriğinizi (metin, resim vb.) aynen geri yükler.
-- **Gizlilik Odaklı & Yerel Motor:** Ses verileri hiçbir buluta gönderilmez. Transkripsiyon doğrudan yerel `whisper.cpp` motoru ve `ggml-small.bin` modeliyle CPU/GPU üzerinde işlenir.
+- **Gizlilik Odaklı & Yerel Motor:** Ses verileri hiçbir buluta gönderilmez. Transkripsiyon doğrudan yerel `whisper.cpp` motoru ve `ggml-large-v3-turbo-q5_0.bin` modeliyle CPU/GPU üzerinde işlenir.
 - **Opsiyonel LLM Temizleme:** **Sağ Ctrl + Sağ Shift** kombinasyonuyla bas-konuş yapıldığında, Gemini veya OpenAI API'si üzerinden dolgu kelimeleri (`ııı`, `eee`, `şey`) elenir ve imla düzeltilerek yapıştırılır.
 - **WPF Hap Arayüzü (Pill Overlay):** Ekranın ortasında veya imleç hizasında anlık durum bildiren şık animasyonlu overlay penceresi.
 - **Markdown Günlüğü:** Başarılı dikteler `%USERPROFILE%\Dictation\YYYY-MM.md` dosyasına zaman damgasıyla arşivlenir.
